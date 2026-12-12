@@ -18,7 +18,7 @@
 
 ### Quiénes somos
 
-**Inkametrics** (*Inkapitales Metrics and Analytics*) es la línea de analítica financiera de Inkapitales. Construimos herramientas y modelos financieros de código abierto con estándar institucional y fáciles de usar: al servicio de la comunidad financiera y académica, y productos especializados para los equipos que necesitan resultados trazables y defendibles.
+**Inkametrics** (*Inkapitales Metrics and Analytics*) es la línea de analítica financiera de Inkapitales. Construimos herramientas y modelos financieros con estándar institucional y fáciles de usar: proyectos de código abierto al servicio de la comunidad financiera y académica, y productos especializados para los equipos que necesitan resultados trazables y defendibles.
 
 ### Productos
 
